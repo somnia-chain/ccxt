@@ -11,6 +11,10 @@ import type { Dict, int, Int, Str, Strings, Num, Market, Currencies, Order, Orde
 
 //  ---------------------------------------------------------------------------
 
+// DEPRECATED: uses the legacy dreamDEX API, which is being retired. No CCXT replacement yet;
+// use BEEF /v0 (https://mainnet.markets-api.smk.somnia.host/v0) for market data and
+// @somnia-chain/markets-sdk for trading.
+
 /**
  * @class dreamdex
  * @augments Exchange
